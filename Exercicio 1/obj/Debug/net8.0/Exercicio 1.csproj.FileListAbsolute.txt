@@ -1,0 +1,14 @@
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\bin\Debug\net8.0\Exercicio 1.exe
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\bin\Debug\net8.0\Exercicio 1.deps.json
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\bin\Debug\net8.0\Exercicio 1.runtimeconfig.json
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\bin\Debug\net8.0\Exercicio 1.dll
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\bin\Debug\net8.0\Exercicio 1.pdb
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\obj\Debug\net8.0\Exercicio 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\obj\Debug\net8.0\Exercicio 1.AssemblyInfoInputs.cache
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\obj\Debug\net8.0\Exercicio 1.AssemblyInfo.cs
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\obj\Debug\net8.0\Exercicio 1.csproj.CoreCompileInputs.cache
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\obj\Debug\net8.0\Exercicio 1.dll
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\obj\Debug\net8.0\refint\Exercicio 1.dll
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\obj\Debug\net8.0\Exercicio 1.pdb
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\obj\Debug\net8.0\Exercicio 1.genruntimeconfig.cache
+C:\Users\juan59267226\Documents\Senac\Programação\Lista 2\Exercicio 1\Exercicio 1\obj\Debug\net8.0\ref\Exercicio 1.dll
